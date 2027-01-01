@@ -18,7 +18,6 @@
 }
 
 * { box-sizing:border-box; }
-
 html { scroll-behavior:smooth; }
 
 body {
@@ -79,9 +78,7 @@ radial-gradient(ellipse at 78% 48%,#5c2028 0,#2b171d 23%,transparent 54%),
 linear-gradient(125deg,#101114,#17191e 52%,#28171c);
 }
 
-.hero-inner {
-padding:150px 0 90px;
-}
+.hero-inner { padding:150px 0 90px; }
 
 .eyebrow,.kicker {
 color:var(--red);
@@ -217,9 +214,7 @@ color:var(--muted);
 
 /* REPRESENTATIVE PROFILE */
 
-.profile {
-background:#101114;
-}
+.profile { background:#101114; }
 
 .profile-grid {
 display:grid;
@@ -251,6 +246,63 @@ margin:12px 0;
 .profile-description {
 color:var(--muted);
 font-size:15px;
+}
+
+/* OFFICIAL TEAM KIT */
+
+.team-kit {
+background:#15171b;
+}
+
+.kit-heading {
+margin-bottom:40px;
+}
+
+.kit-title {
+font-size:clamp(42px,8vw,76px);
+line-height:1.05;
+letter-spacing:-.04em;
+margin:15px 0;
+}
+
+.kit-subtitle {
+color:var(--muted);
+letter-spacing:3px;
+font-size:12px;
+}
+
+.kit-image {
+width:100%;
+overflow:hidden;
+border:1px solid var(--line);
+background:#fff;
+}
+
+.kit-image img {
+display:block;
+width:100%;
+height:auto;
+transition:transform .5s ease;
+}
+
+.kit-image:hover img {
+transform:scale(1.02);
+}
+
+.kit-info {
+max-width:680px;
+margin-top:45px;
+}
+
+.kit-info h3 {
+font-size:30px;
+letter-spacing:2px;
+margin:12px 0;
+}
+
+.kit-info p {
+color:var(--muted);
+font-size:14px;
 }
 
 /* RECRUIT */
@@ -300,11 +352,16 @@ letter-spacing:.12em;
 
 @media(max-width:760px) {
 .nav { height:64px; }
-.navlinks { gap:12px;font-size:10px; }
-.navlinks a:nth-child(2) { display:none; }
+.navlinks { gap:10px;font-size:9px; }
 .brand { font-size:18px; }
 .hero { min-height:650px; }
-.about-grid,.profile-grid,.cta-grid { grid-template-columns:1fr; }
+
+.about-grid,
+.profile-grid,
+.cta-grid {
+grid-template-columns:1fr;
+}
+
 .cards { grid-template-columns:1fr; }
 .stats { grid-template-columns:1fr; }
 .foot { flex-direction:column; }
@@ -318,10 +375,12 @@ section { padding:65px 0; }
 <header>
 <div class="wrap nav">
 <a class="brand" href="#top">MIN<span>PRO</span></a>
+
 <nav class="navlinks">
 <a href="#about">ABOUT</a>
 <a href="#team">TEAM</a>
 <a href="#profile">PROFILE</a>
+<a href="#kit">KIT</a>
 <a href="#recruit">RECRUIT</a>
 </nav>
 </div>
@@ -333,6 +392,7 @@ section { padding:65px 0; }
 
 <section class="hero">
 <div class="wrap hero-inner">
+
 <div class="eyebrow">2027 / NEW TEAM PROJECT</div>
 
 <h1>RACE BEYOND<span>LIMITS.</span></h1>
@@ -346,6 +406,7 @@ MINPRO CYCLING TEAMは、関東・東海を拠点にクリテリウムを中心�
 <a class="btn" href="#recruit">JOIN OUR TEAM</a>
 <a class="btn outline" href="#recruit">BECOME A PARTNER</a>
 </div>
+
 </div>
 </section>
 
@@ -361,6 +422,7 @@ MINPRO CYCLING TEAMは、関東・東海を拠点にクリテリウムを中心�
 </div>
 
 <div class="about-grid">
+
 <div class="statement">
 速さだけではなく、<em>成長する姿勢</em>を大切に。<br>
 一人ひとりの挑戦が、チームの力になる。
@@ -373,6 +435,7 @@ MINPRO CYCLING TEAMは、競技経験や現在の実力だけで選手を限定�
 レース活動を通じて選手とチームがともに成長し、ロードレースの魅力を発信していきます。
 </p>
 </div>
+
 </div>
 
 <div class="stats">
@@ -466,13 +529,53 @@ MINPRO CYCLING TEAM 代表。
 </div>
 </section>
 
+<!-- OFFICIAL TEAM KIT -->
+
+<section id="kit" class="team-kit">
+<div class="wrap">
+
+<div class="kit-heading">
+<div class="kicker">04 / TEAM EQUIPMENT</div>
+
+<h2 class="kit-title">
+OFFICIAL<br>
+TEAM KIT.
+</h2>
+
+<p class="kit-subtitle">
+THE IDENTITY OF MINPRO.
+</p>
+</div>
+
+<div class="kit-image">
+<img
+src="minpro-team-kit-2027.webp"
+alt="MINPRO CYCLING TEAM 2027 Official Team Kit"
+loading="lazy">
+</div>
+
+<div class="kit-info">
+
+<div class="kicker">2027 COLLECTION</div>
+
+<h3>BUILT TO RACE.</h3>
+
+<p>
+MINPRO CYCLING TEAMのアイデンティティを表現したオフィシャルチームキット。
+独自のカラーリングとグラフィックで、チームの存在感を表現する。
+</p>
+
+</div>
+</div>
+</section>
+
 <!-- RECRUIT & SPONSOR -->
 
 <section class="cta" id="recruit">
 <div class="wrap">
 
 <div class="section-head">
-<div class="kicker">04 / RECRUIT & PARTNERSHIP</div>
+<div class="kicker">05 / RECRUIT & PARTNERSHIP</div>
 <h2>FIND YOUR NEXT.</h2>
 <p>MINPROでは、ともに挑戦する新しい仲間とパートナーを募集しています。</p>
 </div>
@@ -513,7 +616,7 @@ MINPRO CYCLING TEAM 代表。
 <div class="wrap">
 
 <div class="section-head">
-<div class="kicker">05 / CONTACT</div>
+<div class="kicker">06 / CONTACT</div>
 <h2>LET'S TALK.</h2>
 <p>選手募集・スポンサー協賛・その他のお問い合わせをお待ちしています。</p>
 </div>
